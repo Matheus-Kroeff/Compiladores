@@ -1,4 +1,7 @@
-# Compilador Portugol → MEPA
+<h1>
+  <img src="docs/img/logo-compilador.svg" alt="Ícone de compilador" height="56" align="absmiddle">
+  Compilador Portugol → MEPA
+</h1>
 
 ![Linguagem](https://img.shields.io/badge/linguagem-C-00599C?logo=c&logoColor=white)
 ![Alvo](https://img.shields.io/badge/alvo-MEPA-orange)
